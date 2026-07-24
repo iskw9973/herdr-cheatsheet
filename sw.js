@@ -1,13 +1,14 @@
 // ネットワーク優先＋キャッシュフォールバック。オンライン時は常に最新を取り、
 // 取れたものをキャッシュしておいてオフライン時はそれを返す。
 // ページを追加したら PRECACHE に足して CACHE のバージョンを上げる。
-var CACHE = 'cheatsheets-v1';
+var CACHE = 'cheatsheets-v2';
 var PRECACHE = [
   './',
   './herdr/',
   './ghostty/',
   './zsh/',
   './nvim/',
+  './finder/',
   './assets/base.css',
   './assets/qrcode.js',
   './assets/page.js',

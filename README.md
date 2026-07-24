@@ -7,6 +7,7 @@
 - Ghostty: https://iskw9973.github.io/cheatsheets/ghostty/
 - Zsh Line Editing: https://iskw9973.github.io/cheatsheets/zsh/
 - Neovim: https://iskw9973.github.io/cheatsheets/nvim/
+- Finder: https://iskw9973.github.io/cheatsheets/finder/
 
 ## 構成
 
